@@ -42,6 +42,8 @@ If your model has these point attributes, from 0 to 1, the oak responds to them.
 
 The wood texture isn't labelled as oak by its maker. It's coloured to look like it here.
 
+Notes for AI agents are in [AGENTS.md](AGENTS.md).
+
 ## Textures
 
 The 8K wood and 4K end-grain images are unchanged apart from their file names. The smaller sizes were made from them. Colours are adjusted in the materials.
@@ -69,6 +71,7 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **1.0.3:** notes for AI agents
 - **1.0.2:** new picture and clearer instructions
 - **1.0.1:** cracks no longer shine
 - **1.0.0:** first version
