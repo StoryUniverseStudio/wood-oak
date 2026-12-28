@@ -1,13 +1,19 @@
 {
-  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.0.0/asset.schema.json",
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.2.0/asset.schema.json",
   "schema": 1,
   "name": "wood-oak",
   "title": "Oak wood",
   "description": "Dark, handled oak and matching end grain, for Blender and Cycles.",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "type": "material",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/wood-oak",
+  "tags": [
+    "oak",
+    "timber",
+    "wood"
+  ],
+  "thumbnail": "images/thumbnail.jpg",
   "blender": {
     "tested": "5.3"
   },

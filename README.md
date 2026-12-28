@@ -71,6 +71,7 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **1.0.5:** adds tags and a thumbnail to asset.json. The Blender files are the same
 - **1.0.4:** adds asset.json, which lists the version and what this needs
 - **1.0.3:** notes for AI agents
 - **1.0.2:** new picture and clearer instructions
