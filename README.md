@@ -1,8 +1,10 @@
 # Oak wood
 
-Dark, handled oak and matching end grain, for Blender and Cycles.
+Dark, handled oak and matching end grain, for Blender and Cycles. Use it on boards, beams, furniture, barrels or anything else made of wood.
 
-![Oak and its end grain](images/preview.jpg)
+This repository has materials only, with no models.
+
+![Oak on two boards and a turned post](images/preview.jpg)
 
 ## Files
 
@@ -16,9 +18,27 @@ Each has the same two materials, **Oak** and **Oak end grain**. Keep the `maps` 
 
 ## How to use it
 
-1. Link or append the materials. They're made to go with [wooden-board](https://github.com/StoryUniverseStudio/wooden-board).
-2. On your own mesh, use a UV map called `UVMap`, scaled so that 1 UV unit is 1 metre, with grain along U. The long grain repeats every 48 cm. That is finer than its published 80 cm, because it looks closer to real oak. The end grain repeats every 45 cm, chosen by eye.
-3. Optional point attributes, from 0 to 1: `wear` for rubbed edges, `cavity` for cracks, and `grime`, `stain` and `rustrun` for the dirt made by [weathering](https://github.com/StoryUniverseStudio/weathering). Oak reacts strongly to iron, so its stains are dark.
+1. Link or append **Oak** and **Oak end grain** from one of the files.
+2. Give your model a UV map called `UVMap`, scaled so that 1 UV unit is 1 metre, with the grain along U.
+3. Put **Oak** on the long faces and **Oak end grain** on the cut ends.
+
+That's all it needs. [Wooden board](https://github.com/StoryUniverseStudio/wooden-board) is an adjustable board that already has everything set up.
+
+**Scale:** the long grain repeats every 48 cm. That is finer than its published 80 cm, because it looks closer to real oak.
+
+**End grain** is a picture of a whole log end that repeats every 45 cm, a size chosen by eye. The middle of the log is at 0.225, 0.225 in the UV map. Keep each cut end within about 15 cm of it to avoid the bark.
+
+### Optional: wear and dirt
+
+If your model has these point attributes, from 0 to 1, the oak responds to them. Without them, you get clean oak.
+
+| Attribute | Shows |
+|---|---|
+| `wear` | Rubbed edges |
+| `cavity` | Dark cracks |
+| `grime` | Dirt |
+| `stain` | Dark staining where iron touches the wood |
+| `rustrun` | Rust marks |
 
 The wood texture isn't labelled as oak by its maker. It's coloured to look like it here.
 
@@ -46,3 +66,9 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 ## Licence
 
 [CC0 1.0 Universal](https://creativecommons.org/publicdomain/zero/1.0/). You can copy, change and use this for anything, including commercial work, without asking or giving credit. The full text is in [LICENSE](LICENSE).
+
+## Versions
+
+- **1.0.2:** new picture and clearer instructions
+- **1.0.1:** cracks no longer shine
+- **1.0.0:** first version
