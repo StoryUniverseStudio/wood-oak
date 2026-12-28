@@ -1,0 +1,30 @@
+{
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.0.0/asset.schema.json",
+  "schema": 1,
+  "name": "wood-oak",
+  "title": "Oak wood",
+  "description": "Dark, handled oak and matching end grain, for Blender and Cycles.",
+  "version": "1.0.4",
+  "type": "material",
+  "license": "CC0-1.0",
+  "repository": "https://github.com/StoryUniverseStudio/wood-oak",
+  "blender": {
+    "tested": "5.3"
+  },
+  "sources": [
+    {
+      "title": "Wood 049",
+      "author": "ambientCG",
+      "url": "https://ambientcg.com/a/Wood049",
+      "license": "CC0-1.0",
+      "download": "https://ambientcg.com/get?file=Wood049_8K-JPG.zip"
+    },
+    {
+      "title": "Tree End 003",
+      "author": "ambientCG",
+      "url": "https://ambientcg.com/a/TreeEnd003",
+      "license": "CC0-1.0",
+      "download": "https://ambientcg.com/get?file=TreeEnd003_4K-JPG.zip"
+    }
+  ]
+}

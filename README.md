@@ -42,7 +42,7 @@ If your model has these point attributes, from 0 to 1, the oak responds to them.
 
 The wood texture isn't labelled as oak by its maker. It's coloured to look like it here.
 
-Notes for AI agents are in [AGENTS.md](AGENTS.md).
+Notes for AI agents are in [AGENTS.md](AGENTS.md). The version and texture sources are in [asset.json](asset.json), in a [format](https://github.com/StoryUniverseStudio/asset-format) that programs can read.
 
 ## Textures
 
@@ -71,6 +71,7 @@ This was made with AI assistance, using **Claude Opus 5.6** by [Anthropic](https
 
 ## Versions
 
+- **1.0.4:** adds asset.json, which lists the version and what this needs
 - **1.0.3:** notes for AI agents
 - **1.0.2:** new picture and clearer instructions
 - **1.0.1:** cracks no longer shine

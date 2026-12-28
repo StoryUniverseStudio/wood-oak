@@ -10,6 +10,7 @@ Two oak materials, for the long faces and the cut ends of anything made of wood.
 | `Oak wood - 4K.blend` | 4K |
 | `Oak wood - 1K.blend` | 1K |
 | `maps/` | The images. Every `.blend` finds them by relative path, so keep the folder beside the files |
+| `asset.json` | The version, and where the textures came from. It needs no other repositories. [Format](https://github.com/StoryUniverseStudio/asset-format) |
 
 Material names are the same in all three files, so one can be swapped for another.
 
@@ -45,4 +46,5 @@ Link rather than append where you can. The 8K images are large, and linking avoi
 - Say in the readme that AI was used, and name the model.
 - Don't put personal details, private project names or folder paths in any file. Blender writes your folder path into every `.blend` it saves, so search the uncompressed file for it before committing.
 - Keep each file under 100 MB, which is GitHub's limit.
-- Add a line to **Versions** in the readme, and tag the release to match.
+- Add a line to **Versions** in the readme, change `version` in `asset.json`, and tag the release to match.
+- Keep the rest of `asset.json` true. After a rebuild, set each dependency to the version you built with. If you add or remove a texture, change `sources`.
