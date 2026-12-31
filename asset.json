@@ -1,22 +1,16 @@
 {
-  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.2.0/asset.schema.json",
+  "$schema": "https://raw.githubusercontent.com/StoryUniverseStudio/asset-format/v1.7.1/asset.schema.json",
   "schema": 1,
   "name": "wood-oak",
   "title": "Oak wood",
   "description": "Dark, handled oak and matching end grain, for Blender and Cycles.",
-  "version": "1.0.5",
+  "version": "1.0.6",
   "type": "material",
   "license": "CC0-1.0",
   "repository": "https://github.com/StoryUniverseStudio/wood-oak",
-  "tags": [
-    "oak",
-    "timber",
-    "wood"
-  ],
+  "tags": ["oak", "timber", "wood"],
   "thumbnail": "images/thumbnail.jpg",
-  "blender": {
-    "tested": "5.3"
-  },
+  "blender": {"tested": "5.3"},
   "sources": [
     {
       "title": "Wood 049",
@@ -32,5 +26,12 @@
       "license": "CC0-1.0",
       "download": "https://ambientcg.com/get?file=TreeEnd003_4K-JPG.zip"
     }
-  ]
+  ],
+  "interface": {
+    "offers": [
+      {"name": "Oak", "kind": "material", "file": "Oak wood.blend", "attributes": ["cavity", "grime", "rustrun", "stain", "wear"]},
+      {"name": "Oak end grain", "kind": "material", "file": "Oak wood.blend", "attributes": ["cavity", "grime", "rustrun", "stain", "wear"]}
+    ],
+    "ready_made": [{"file": "Oak wood - 1K.blend", "level": "1K"}, {"file": "Oak wood - 4K.blend", "level": "4K"}]
+  }
 }
